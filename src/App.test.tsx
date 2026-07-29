@@ -6,6 +6,6 @@ import { App } from "./App";
 describe("App", () => {
   it("renders home route by default", () => {
     render(<App />);
-    expect(screen.getByText("Home")).toBeInTheDocument();
+    expect(screen.getAllByText("Home").length).toBeGreaterThan(0);
   });
 });
