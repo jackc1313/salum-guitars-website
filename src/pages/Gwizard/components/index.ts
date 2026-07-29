@@ -1,4 +1,13 @@
 export { ProgressBar } from "./ProgressBar";
-export { OptionCard } from "./OptionCard";
 export { StepLayout } from "./StepLayout";
+export { OptionCard } from "./OptionCard";
 export { GuitarPreview } from "./GuitarPreview";
+export { StepBodyShape } from "./StepBodyShape";
+export { StepBodyWood } from "./StepBodyWood";
+export { StepTop } from "./StepTop";
+export { StepNeck } from "./StepNeck";
+export { StepScale } from "./StepScale";
+export { StepFretboard } from "./StepFretboard";
+export { StepPickups } from "./StepPickups";
+export { StepHardware } from "./StepHardware";
+export { StepFinish } from "./StepFinish";
