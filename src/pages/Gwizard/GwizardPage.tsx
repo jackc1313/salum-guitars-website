@@ -1,5 +1,6 @@
 import { useWizardState } from "./hooks/useWizardState";
 import { ProgressBar } from "./components/ProgressBar";
+import { GuitarPreview } from "./components/GuitarPreview";
 
 export const GwizardPage = () => {
   const wizard = useWizardState();
@@ -13,9 +14,7 @@ export const GwizardPage = () => {
           <p className="text-muted">Step {wizard.currentStep} — content coming soon</p>
         </div>
         <div className="lg:sticky lg:top-24 lg:self-start">
-          <div className="aspect-[2/3] bg-surface rounded-lg flex items-center justify-center text-muted border border-surface-light">
-            [ Guitar Preview ]
-          </div>
+          <GuitarPreview state={wizard.state} />
         </div>
       </div>
     </div>
