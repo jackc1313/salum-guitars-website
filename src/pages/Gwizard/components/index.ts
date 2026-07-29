@@ -11,3 +11,4 @@ export { StepFretboard } from "./StepFretboard";
 export { StepPickups } from "./StepPickups";
 export { StepHardware } from "./StepHardware";
 export { StepFinish } from "./StepFinish";
+export { StepSummary } from "./StepSummary";

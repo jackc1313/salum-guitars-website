@@ -11,10 +11,11 @@ import {
   StepPickups,
   StepHardware,
   StepFinish,
+  StepSummary,
 } from "./components";
 
 export const GwizardPage = () => {
-  const { currentStep, state, updateState, nextStep, prevStep, goToStep, canProceed } =
+  const { currentStep, state, updateState, nextStep, prevStep, goToStep, reset, canProceed } =
     useWizardState();
 
   const stepProps = {
@@ -36,7 +37,7 @@ export const GwizardPage = () => {
       case 7: return <StepPickups {...stepProps} />;
       case 8: return <StepHardware {...stepProps} />;
       case 9: return <StepFinish {...stepProps} />;
-      case 10: return <p className="text-muted">Summary — coming next</p>;
+      case 10: return <StepSummary state={state} onBack={prevStep} onReset={reset} />;
       default: return null;
     }
   };
